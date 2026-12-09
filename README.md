@@ -1,7 +1,7 @@
 # Laboratorio React con Vite
 Nombre: Shirley Tenelanda
 
-##Consulta 1: Formas de dar estilos a un componente en React 
+## Consulta 1: Formas de dar estilos a un componente en React 
 1. **CSS global:** un archivo `.css` importado en `main.jsx` o `App.jsx` (`import './index.css'`) y usado con `className`. Los estilos afectan a toda la aplicación.
 2. **Un archivo CSS por componente:** cada componente importa su propio CSS (`import './Navbar.css'`). Es la forma usada en este proyecto. Ojo: igual son estilos globales, solo que organizados por archivo.
 3. **CSS Modules:** archivos `.module.css` cuyas clases solo aplican al componente que los importa (`import styles from './Navbar.module.css'`).
