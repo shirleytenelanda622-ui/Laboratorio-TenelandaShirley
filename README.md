@@ -15,7 +15,7 @@ Nombre: Shirley Tenelanda
 
 **a) ¿Cómo se realiza el despliegue a producción?**
 
-1. Generar la versión de producción del proyecto con `npm run build`, que crea la carpeta `dist/`.
+1. Generar la versión de producción del proyecto con `npm run build` sin olvidar ejecutar `npm install`, que crea la carpeta `dist/`.
 2. Publicar esa carpeta en Netlify de una de estas formas:
    - **Manual:** entrar a [app.netlify.com/drop](https://app.netlify.com/drop) y arrastrar la carpeta `dist`.
    - **Con GitHub:** subir el proyecto a un repositorio, en Netlify elegir *Add new site → Import an existing project* y configurar:
